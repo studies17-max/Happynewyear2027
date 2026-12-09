@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy New Year 2027</title>
+<meta name="claude:search" content="A Happy New Year 2027 celebration website with continuous golden and orange canvas fireworks over a black night sky, a glowing animated title, floating gold particles, confetti, a countdown to 1 January 2027, generated background music with a mute button, and a Made by Krishna Thapa signature. Similar to a digital New Year greeting card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Great+Vibes&family=Nunito:ital,wght@0,400;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="horizon" aria-hidden="true"></div>
+
+<button id="snd" class="snd" aria-pressed="false">Music off</button>
+
+<main>
+  <h1 class="title">
+    <span class="zoom"><span class="l1 gold">Happy New Year</span></span>
+    <span class="zoom z2"><span class="l2 gold">2027</span></span>
+  </h1>
+  <p class="msg">May this New Year bring happiness, success, love, and endless opportunities into your life!</p>
+  <div class="cd" id="cd" role="timer" aria-label="Countdown to 1 January 2027">
+    <div><b id="cd-d">0</b><small>Days</small></div>
+    <div><b id="cd-h">00</b><small>Hours</small></div>
+    <div><b id="cd-m">00</b><small>Minutes</small></div>
+    <div><b id="cd-s">00</b><small>Seconds</small></div>
+  </div>
+  <p class="hint">Tap anywhere to launch a firework</p>
+</main>
+
+<footer class="sign">✨ Made by Krishna Thapa ✨</footer>
+<script src="script.js"></script>
+</body>
+</html>
